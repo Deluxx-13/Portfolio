@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucky Christian B. De Castro | Portfolio</title>
+  <!-- Clean modern font (falls back smoothly to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <!-- External CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-badge">LC</span>
+        <span class="brand-name">Lucky Christian B. De Castro</span>
+      </a>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle Light or Dark Mode"
+          title="Toggle Light/Dark Mode"
+        >
+          <!-- Sun icon (shown in Dark Mode) -->
+          <svg id="icon-sun" class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in Light Mode) -->
+          <svg id="icon-moon" class="theme-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="greeting-pill">
+            <span class="dot dot-indigo"></span>
+            <span id="greeting"> Good Afternoon! Welcome to my portfolio.</span>
+          </div>
+
+          <p class="hero-eyebrow">WELCOME TO MY PORTFOLIO WEBSITE!</p>
+
+          <h1 class="hero-title">
+            <span class="text-gradient">Lucky Christian B. De Castro</span>
+          </h1>
+
+          <p class="hero-role">
+            Aspiring UI/UX Designer, Web Developer, and AI Engineer
+          </p>
+
+          <p class="hero-intro">
+            Passionate about making your website accessible, aesthetic, and user-friendly.
+            I usually work on interactive web experiences with the use of HTML, CSS, and
+            JavaScript. I also use Claude and Gemini in my AI-engineered applications.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-glow-wrap">
+            <div class="profile-card">
+              <!-- Replace the src below with your own photo, e.g., src="images/profile.jpg" -->
+              <img
+                src="Profile Pic.jpg"
+                alt="Profile picture of Lucky Christian B. De Castro"
+                class="profile-photo"
+              />
+              <div class="profile-card-footer">
+                <div>
+                  <p class="profile-name">Lucky Christian B. De Castro</p>
+                  <p class="profile-tagline">UI/UX, Web Dev &amp; AI Engineering</p>
+                </div>
+                <span class="status-pill">
+                  <span class="dot dot-emerald"></span>
+                  Open to Internships
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">GET TO KNOW ME</p>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            A quick look into my background, education, personal interests, and future career
+            goals in technology.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Card 01 -->
+          <div class="card">
+            <div class="card-heading">
+              <span class="num-badge badge-indigo">01</span>
+              <h3>Personal Background</h3>
+            </div>
+            <p class="card-text">
+              I am a curious, detail-oriented student who loves learning how websites and apps
+              work behind the scenes. It has always amazed me how technology works, and growing
+              up with such inventions makes me wonder and explore more things related to coding,
+              digital arts, and design.
+            </p>
+            <p class="card-text">
+              I believe that clear communication, continuous learning, and teamwork are just as
+              important as writing clean code.
+            </p>
+          </div>
+
+          <!-- Card 02 -->
+          <div class="card">
+            <div class="card-heading">
+              <span class="num-badge badge-cyan">02</span>
+              <h3>Educational Background</h3>
+            </div>
+            <div class="edu-block edu-primary">
+              <h4>Bachelor of Science in Information Technology</h4>
+              <p class="edu-school accent-indigo">
+                Polytechnic University of the Philippines &bull; Present
+              </p>
+              <p class="edu-desc">
+                Coursework includes Web Development Fundamentals, Programming Logic, and UI/UX
+                Design Basics.
+              </p>
+            </div>
+            <div class="edu-block edu-secondary">
+              <h4>Senior High School &mdash; STEM Strand</h4>
+              <p class="edu-school">
+                Pasay City National Science High School &bull; Graduated with Honors
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 03 -->
+          <div class="card">
+            <div class="card-heading">
+              <span class="num-badge badge-emerald">03</span>
+              <h3>Hobbies &amp; Interests</h3>
+            </div>
+            <p class="card-lead">
+              Outside of studying and coding, here are a few things I enjoy doing:
+            </p>
+            <ul class="bullet-list">
+              <li>Playing online games and other brain activity games to sharpen my logical thinking</li>
+              <li>Making layouts and digital arts using Canva</li>
+              <li>Reading and binge-watching movies</li>
+              <li>Playing musical instruments</li>
+              <li>Listening to music</li>
+            </ul>
+          </div>
+
+          <!-- Card 04 -->
+          <div class="card">
+            <div class="card-heading">
+              <span class="num-badge badge-amber">04</span>
+              <h3>Goals &amp; Ambitions</h3>
+            </div>
+            <p class="card-lead">
+              My step-by-step roadmap as I grow into a professional developer:
+            </p>
+            <ol class="numbered-list">
+              <li>Master HTML5 semantics, responsive CSS, and modern JavaScript.</li>
+              <li>Build a strong portfolio of real-world websites and student apps.</li>
+              <li>Combine UI/UX design principles with AI-engineered workflows using Claude and Gemini.</li>
+              <li>Gain hands-on industry experience through a meaningful tech internship.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Credentials & Experience Section (Carousel) -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">INVOLVEMENT &amp; ORGANIZATIONS</p>
+          <h2 class="section-title">Credentials &amp; Experience</h2>
+          <p class="section-subtitle">
+            Student tech communities, leadership roles, and hands-on organizational experiences.
+          </p>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="carousel-viewport" aria-roledescription="carousel" aria-label="Credentials and Experience">
+            <div id="experience-track" class="carousel-track">
+              <!-- Slide 1: AWS -->
+              <article class="carousel-slide">
+                <div class="card exp-card exp-card-amber">
+                  <div class="exp-card-top">
+                    <!-- Replace src with your logo file, e.g., src="aws-logo.png" -->
+                    <div class="org-logo-box">
+                      <img
+                        src="aws.jpg"
+                        alt="AWS Cloud Club and AWS Student Builder Group logo"
+                      />
+                    </div>
+                    <span class="level-pill pill-amber">Leadership &amp; Operation</span>
+                  </div>
+
+                  <h3 class="exp-heading">AWS Cloud Club &amp; AWS Student Builder Group</h3>
+
+                  <ul class="dot-list dot-list-amber exp-roles">
+                    <li>AWS Member &ndash; Operations Department (Usher)</li>
+                    <li>AWS Student Builder &ndash; Cloud Computing Member</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Slide 2: Microsoft Campus Club PUP -->
+              <article class="carousel-slide">
+                <div class="card exp-card exp-card-indigo">
+                  <div class="exp-card-top">
+                    <!-- Replace src with your logo file, e.g., src="mcc-logo.png" -->
+                    <div class="org-logo-box">
+                      <img
+                        src="Microsoft.jpg"
+                        alt="Microsoft Campus Club PUP logo"
+                      />
+                    </div>
+                    <span class="level-pill pill-indigo">Leadership &amp; Operation</span>
+                  </div>
+
+                  <h3 class="exp-heading">Microsoft Campus Club PUP</h3>
+
+                  <ul class="dot-list dot-list-indigo exp-roles">
+                    <li>Operations Coordinator</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Slide 3: Cisco NetConnect PUP -->
+              <article class="carousel-slide">
+                <div class="card exp-card exp-card-cyan">
+                  <div class="exp-card-top">
+                    <div class="org-logo-box">
+                      <img
+                        src="Cisconet.png"
+                        alt="Cisco NetConnect PUP logo"
+                      />
+                    </div>
+                    <span class="level-pill pill-cyan">Networking</span>
+                  </div>
+
+                  <h3 class="exp-heading">Cisco NetConnect PUP</h3>
+
+                  <ul class="dot-list dot-list-cyan exp-roles">
+                    <li>Enterprise Networking</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Slide 4: Google Developers Group on Campus PUP -->
+              <article class="carousel-slide">
+                <div class="card exp-card exp-card-emerald">
+                  <div class="exp-card-top">
+                    <!-- Replace src with your logo file, e.g., src="gdg-logo.png" -->
+                    <div class="org-logo-box">
+                      <img
+                        src="GDG.png"
+                        alt="Google Developers Group on Campus PUP logo"
+                      />
+                    </div>
+                    <span class="level-pill pill-emerald">Web Development</span>
+                  </div>
+
+                  <h3 class="exp-heading">Google Developers Group on Campus PUP</h3>
+
+                  <ul class="dot-list dot-list-emerald exp-roles">
+                    <li>Web Developer Cadet</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="carousel-controls">
+            <button
+              id="exp-prev"
+              class="carousel-btn"
+              type="button"
+              aria-label="Previous experience slide"
+            >
+              &#8592;
+            </button>
+
+            <div id="exp-dots" class="carousel-dots" role="tablist" aria-label="Choose slide"></div>
+
+            <button
+              id="exp-next"
+              class="carousel-btn"
+              type="button"
+              aria-label="Next experience slide"
+            >
+              &#8594;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">WHAT I CAN DO</p>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-subtitle">
+            A breakdown of my foundational technical skills and interpersonal strengths.
+          </p>
+        </div>
+
+        <div class="skills-top-grid">
+          <!-- Core Competencies Card -->
+          <div class="card">
+            <h3 class="card-title">Core Competencies</h3>
+            <div class="competencies-grid">
+              <div>
+                <h4 class="mini-label accent-indigo">TECHNICAL SKILLS</h4>
+                <ul class="dot-list dot-list-indigo">
+                  <li>HTML &amp; Semantic Markup</li>
+                  <li>CSS &amp; Responsive Design</li>
+                  <li>JavaScript</li>
+                  <li>Basic Git &amp; Version Control</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="mini-label accent-emerald">SOFT SKILLS</h4>
+                <ul class="dot-list dot-list-emerald">
+                  <li>Communication Skills</li>
+                  <li>Problem Solving</li>
+                  <li>Time Management</li>
+                  <li>Team Collaboration</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proficiency Overview Card -->
+          <div class="card">
+            <h3 class="card-title">Proficiency Overview</h3>
+            <div class="progress-group">
+              <div class="progress-item">
+                <div class="progress-header">
+                  <span>HTML</span>
+                  <span class="accent-indigo">90%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-indigo" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-header">
+                  <span>CSS</span>
+                  <span class="accent-cyan">85%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-cyan" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-header">
+                  <span>JavaScript</span>
+                  <span class="accent-amber">75%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-amber" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-header">
+                  <span>Communication Skills</span>
+                  <span class="accent-emerald">88%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-emerald" style="width: 88%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-header">
+                  <span>Problem Solving</span>
+                  <span class="accent-purple">82%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-bar bar-purple" style="width: 82%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills Summary Table Card -->
+        <div class="card table-card">
+          <div class="table-card-header">
+            <h3 class="card-title">Skills Summary Table</h3>
+            <p class="card-lead">Detailed breakdown of skill categories and practical application.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th>SKILL</th>
+                  <th>CATEGORY</th>
+                  <th>LEVEL</th>
+                  <th>APPLIED IN</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="skill-col">HTML</td>
+                  <td>Frontend Development</td>
+                  <td><span class="level-pill pill-indigo">Proficient</span></td>
+                  <td>Semantic page structures, forms, tables</td>
+                </tr>
+                <tr>
+                  <td class="skill-col">CSS</td>
+                  <td>Styling &amp; Layout</td>
+                  <td><span class="level-pill pill-cyan">Intermediate</span></td>
+                  <td>Responsive grids, flexbox, hover animations</td>
+                </tr>
+                <tr>
+                  <td class="skill-col">JavaScript</td>
+                  <td>Interactivity</td>
+                  <td><span class="level-pill pill-amber">Beginner&ndash;Intermediate</span></td>
+                  <td>Form validation, event handling, theme toggles</td>
+                </tr>
+                <tr>
+                  <td class="skill-col">Communication Skills</td>
+                  <td>Soft Skill</td>
+                  <td><span class="level-pill pill-emerald">Strong</span></td>
+                  <td>Class presentations, team documentation</td>
+                </tr>
+                <tr>
+                  <td class="skill-col">Problem Solving</td>
+                  <td>Analytical Skill</td>
+                  <td><span class="level-pill pill-purple">Strong</span></td>
+                  <td>Debugging code, planning page layouts</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects / Gallery Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">FEATURED WORK AND WORKSHOPS</p>
+          <h2 class="section-title">Projects &amp; Volunteer Works</h2>
+          <p class="section-subtitle">
+            A showcase of sample web outputs, Canva digital layouts, and Certifications from volunteer Workshops.
+            Click any image to preview it up close.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All Projects</button>
+          <button class="filter-btn" data-filter="web" type="button">Web Dev</button>
+          <button class="filter-btn" data-filter="design" type="button">Design</button>
+          <button class="filter-btn" data-filter="cert" type="button">Certifications</button>
+          <button class="filter-btn" data-filter="volunteer" type="button">Volunteer</button>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="project-card" data-category="web">
+            <div class="project-img-wrap">
+              <img
+                src="Super El nino.png"
+                alt="Personal Portfolio Website preview"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-indigo">Web Dev</span>
+              <h3>Preparation with Super El Nino 2027 </h3>
+              <p>Website built to inform about the uprising and coming of the phenomenal Super El Nino on 2027.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card" data-category="design">
+            <div class="project-img-wrap">
+              <img
+                src="Layout.png"
+                alt="Canva digital arts and layout portfolio preview"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-cyan">Design</span>
+              <h3>Canva Layouts &amp; Digital Arts</h3>
+              <p>Event graphics, modern posters, and UI layout explorations crafted with visual balance.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card" data-category="cert">
+            <div class="project-img-wrap">
+              <img
+                src="Hour of AI.png"
+                alt="Code AI certification"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-purple">Certifications</span>
+              <h3>Hour of AI</h3>
+              <p>An online workshop led by CodeAI.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card" data-category="cert">
+            <div class="project-img-wrap">
+              <img
+                src="Hour of Ai- facilitator.png"
+                alt="Code AI certification"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-purple">Certifications</span>
+              <h3>Hour of AI - Virtual Training </h3>
+              <p>A Virtual training led by CodeAI.</p>
+            </figcaption>
+          </figure>
+          
+          <figure class="project-card" data-category="cert">
+            <div class="project-img-wrap">
+              <img
+                src="Cisco cert.png"
+                alt="Cisco Certification"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-purple">Certifications</span>
+              <h3>Cisco Networking Basics</h3>
+              <p>Networking Course provided by the Polytechnic University of the Philippines.</p>
+            </figcaption>
+          </figure>
+          
+          <figure class="project-card" data-category="volunteer">
+            <div class="project-img-wrap">
+              <img
+                src="Roundtable - ODE with antropics.jpg"
+                alt="Interactive JavaScript school activities preview"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-emerald">Volunteer</span>
+              <h3>Ode with Antropic Roundtable</h3>
+              <p>Volunteer work for Casper Studios. A talk about AI usage in the company</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card" data-category="volunteer">
+            <div class="project-img-wrap">
+              <img
+                src="MCC hosting.jpg"
+                alt="Hosting for MCC PUP"
+              />
+            </div>
+            <figcaption>
+              <span class="level-pill pill-emerald">Volunteer</span>
+              <h3>DevDays 2026</h3>
+              <p>Volunteer work as a Host for Microsoft Campus Club. A talk about AI engineering and intro to Github Copilot AI</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">LET'S CONNECT</p>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Have a question, project idea, or internship opportunity? Reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Card -->
+          <div class="contact-info-card">
+            <div>
+              <h3 class="contact-info-title">Contact Information</h3>
+              <p class="contact-info-subtitle">
+                I am always excited to connect with mentors, fellow students, and recruiters. I
+                usually reply within 24 hours.
+              </p>
+
+              <ul class="contact-details">
+                <li>
+                  <span class="contact-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-item-title">Email</span>
+                    <a href="mailto:Lakitiandecastro@gmail.com" class="contact-email-link">
+                      Lakitiandecastro@gmail.com
+                    </a>
+                  </div>
+                </li>
+
+                <li>
+                  <span class="contact-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-item-title">Location</span>
+                    <span class="contact-item-value">Metro Manila, Philippines</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-social-block">
+              <p class="contact-social-label">FIND ME ONLINE</p>
+              <div class="social-buttons">
+                <a
+                  href="https://www.linkedin.com/in/lucky-christian-de-castro/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                >
+                  LinkedIn
+                </a>
+                <a
+                  href="https://www.facebook.com/luckychristian.decastro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                >
+                  Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <form id="contact-form" class="card contact-form" novalidate>
+            <h3 class="card-title">Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">Submit Message</button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Project preview">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-badge">LC</span>
+        <span class="footer-copy">&copy; 2026 Lucky Christian B. De Castro. All rights reserved.</span>
+      </div>
+      <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
