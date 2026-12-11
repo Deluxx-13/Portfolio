@@ -121,12 +121,42 @@ function setupGallery() {
 }
 
 // =========================================================
-// 5. Contact Form Validation & Alert Message
+// 5. Contact Form Validation & Custom Success Modal
 // =========================================================
 function setupContactForm() {
   const form = document.getElementById("contact-form");
   const statusEl = document.getElementById("form-status");
+  const modal = document.getElementById("success-modal");
+  const modalMessage = document.getElementById("success-modal-message");
+  const modalCloseBtn = document.getElementById("success-modal-close");
   if (!form || !statusEl) return;
+
+  function openSuccessModal(senderName) {
+    if (!modal || !modalMessage) return;
+    modalMessage.textContent = `Hi ${senderName}, your message has been sent successfully. I appreciate you reaching out and will reply soon!`;
+    modal.classList.remove("hidden");
+    if (modalCloseBtn) modalCloseBtn.focus();
+  }
+
+  function closeSuccessModal() {
+    if (modal) modal.classList.add("hidden");
+  }
+
+  if (modalCloseBtn) {
+    modalCloseBtn.addEventListener("click", closeSuccessModal);
+  }
+
+  if (modal) {
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeSuccessModal();
+    });
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && modal && !modal.classList.contains("hidden")) {
+      closeSuccessModal();
+    }
+  });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -148,9 +178,9 @@ function setupContactForm() {
       return;
     }
 
-    alert(`Thank you for contacting me, ${name}!`);
-    statusEl.textContent = "Thank you for contacting me! Your message has been received.";
-    statusEl.className = "form-status success";
+    statusEl.textContent = "";
+    statusEl.className = "form-status";
+    openSuccessModal(name);
     form.reset();
   });
 }
