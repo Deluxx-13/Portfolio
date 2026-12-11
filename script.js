@@ -249,6 +249,80 @@ function setupExperienceCarousel() {
   buildDots();
   updateCarousel();
 }
+/* =========================================================
+   Contact Success Notification Modal
+   ========================================================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(4, 7, 18, 0.78);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 2500;
+}
+
+.success-modal-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hover);
+  border-radius: 18px;
+  padding: 36px 28px 28px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  animation: modalPop 0.22s ease-out;
+}
+
+.success-icon-circle {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: var(--emerald-soft);
+  color: var(--emerald-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-icon-circle svg {
+  width: 28px;
+  height: 28px;
+}
+
+.success-modal-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.success-modal-message {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: 26px;
+}
+
+.success-modal-btn {
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
 
 // Initialize all interactive features
 document.addEventListener("DOMContentLoaded", () => {
